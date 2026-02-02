@@ -1,0 +1,21 @@
+# Wireshark MCP Configuration
+# Copy to config.toml and adjust values.
+# All settings can also be set via WIRESHARK_ prefixed environment variables.
+
+# Path to tshark binary. Auto-detected if not set.
+# tshark_path = "D:\\Program Files\\Wireshark\\tshark.exe"
+
+# Directory for saved captures
+# capture_dir = "./captures"
+
+# Default capture duration in seconds
+# default_duration = 120
+
+# Maximum packets per capture
+# max_packets = 100000
+
+# Default network interface (from wireshark_list_interfaces)
+# default_interface = ""
+
+# Default number of top results for ranked outputs
+# default_top_n = 20

@@ -1,0 +1,18 @@
+[project]
+name = "wireshark-mcp"
+version = "0.1.0"
+description = "Network analysis via tshark -- MCP server for capture, analysis, and profiling"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.5.0",
+    "requests>=2.28.0",
+]
+
+[project.scripts]
+wireshark-mcp = "wireshark_mcp:mcp.run"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
