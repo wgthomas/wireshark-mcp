@@ -9,7 +9,7 @@ Network analysis tool via tshark. Portable -- any host with tshark installed.
   "mcpServers": {
     "wireshark": {
       "command": "python",
-      "args": ["D:\\MCP_servers\\wireshark-mcp\\wireshark_mcp.py"],
+      "args": ["/path/to/wireshark-mcp/wireshark_mcp.py"],
       "env": {}
     }
   }

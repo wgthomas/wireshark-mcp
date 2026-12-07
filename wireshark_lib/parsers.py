@@ -112,7 +112,7 @@ def parse_conversations(output: str, top_n: int = 20) -> dict:
             conv_type = "udp"
 
         # Parse conversation lines like:
-        # 192.168.1.62  <-> 31.13.66.10   566 33 kB   722 123 kB   1288 157 kB  0.643  118.677
+        # 192.0.2.62    <-> 31.13.66.10   566 33 kB   722 123 kB   1288 157 kB  0.643  118.677
         match = re.match(
             r"\s*(\S+)\s+<->\s+(\S+)\s+"
             r"(\d+)\s+([\d.]+\s*\S*)\s+"
@@ -158,7 +158,7 @@ def parse_endpoints(output: str, top_n: int = 20) -> dict:
 
     for line in lines:
         # Parse lines like:
-        # 192.168.1.62   4173   997 kB   2236   677 kB   1937   320 kB
+        # 192.0.2.62     4173   997 kB   2236   677 kB   1937   320 kB
         match = re.match(
             r"\s*(\S+)\s+"
             r"(\d+)\s+([\d.]+\s*\S*)\s+"

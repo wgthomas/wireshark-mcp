@@ -3,7 +3,7 @@
 # All settings can also be set via WIRESHARK_ prefixed environment variables.
 
 # Path to tshark binary. Auto-detected if not set.
-# tshark_path = "D:\\Program Files\\Wireshark\\tshark.exe"
+# tshark_path = "C:\\Program Files\\Wireshark\\tshark.exe"
 
 # Directory for saved captures
 # capture_dir = "./captures"

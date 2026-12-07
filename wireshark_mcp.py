@@ -121,7 +121,7 @@ async def wireshark_capture(
     Args:
         interface: Network interface name or number (from wireshark_list_interfaces)
         duration: Capture duration in seconds (default: from config, typically 120)
-        capture_filter: BPF capture filter (e.g., 'host 192.168.1.1', 'port 80')
+        capture_filter: BPF capture filter (e.g., 'host 192.0.2.1', 'port 80')
         max_packets: Maximum packets to capture (default: from config)
         output_name: Output filename (default: auto-generated with timestamp)
 
@@ -217,7 +217,7 @@ async def wireshark_protocol_hierarchy(
 
     Args:
         pcap_file: Path to pcapng/pcap file
-        display_filter: Optional display filter (e.g., 'ip.addr == 192.168.1.1')
+        display_filter: Optional display filter (e.g., 'ip.addr == 192.0.2.1')
     """
     args = ["-q", "-z", "io,phs"]
     if display_filter:
@@ -602,7 +602,7 @@ async def wireshark_traffic_profile(
     Shows protocols used, top destinations, bytes in/out, active ports,
     DNS queries made, and connection patterns for a single device.
 
-    "Tell me everything about what 192.168.1.100 is doing."
+    "Tell me everything about what 192.0.2.100 is doing."
 
     Args:
         target_ip: IP address to profile
